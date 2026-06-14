@@ -34,6 +34,16 @@ backend/storage/generated/
 .env.*
 !.env.example
 
+# ---- TypeScript build artifacts ----
+*.tsbuildinfo
+*.d.ts
+vite.config.js
+
+# ---- Runtime logs ----
+uvicorn.err
+uvicorn.log
+vite.log
+
 # ---- Editor / OS ----
 .vscode/
 .idea/
